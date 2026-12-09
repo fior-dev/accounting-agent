@@ -1,0 +1,27 @@
+# Segredos
+.env
+.env.*
+!.env.example
+
+# Material do curso (só local; é da I2A2)
+materiais-aula-i2a2/
+# Para publicar um PDF próprio, libere com !caminho/arquivo.pdf
+*.pdf
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Ferramentas locais
+.claude/settings.local.json
+.scratch/
+.vscode/
+.idea/
