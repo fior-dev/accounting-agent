@@ -25,3 +25,7 @@ dist/
 .scratch/
 .vscode/
 .idea/
+
+# Instruções do agente (só local)
+AGENTS.md
+CLAUDE.md
