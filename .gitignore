@@ -27,5 +27,5 @@ dist/
 .idea/
 
 # Instruções do agente (só local)
-AGENTS.md
+AGENTS.local.md
 CLAUDE.md
