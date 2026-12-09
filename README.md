@@ -43,14 +43,7 @@ Os notebooks dos experimentos ficam em `docs/notebooks/` e rodam localmente no J
 uv run jupyter lab docs/notebooks
 ```
 
-Os notebooks `aula*` são cópias dos notebooks da I2A2 (Colab). Eles leem a chave com `google.colab.userdata` e instalam pacotes com `!pip`/`!uv`. Para rodar localmente, apague as células com `!` e troque a criação do modelo por:
-
-```python
-from langchain_openai import ChatOpenAI
-from accounting_agent.config import OPENROUTER_API_KEY, OPENROUTER_BASE_URL, OPENROUTER_MODEL
-
-llm = ChatOpenAI(base_url=OPENROUTER_BASE_URL, api_key=OPENROUTER_API_KEY, model=OPENROUTER_MODEL)
-```
+Os notebooks `aula*` partem dos notebooks da I2A2 (feitos para o Colab, com OpenAI e OpenRouter) e foram adaptados para rodar localmente com a Anthropic via LangChain (`ChatAnthropic`). A chave vem do `.env` (`ANTHROPIC_API_KEY`); o modelo padrão é `claude-opus-5-5`, trocável em `ANTHROPIC_MODEL`. No VS Code, escolha o kernel do `.venv` do projeto.
 
 ## Licença
 
